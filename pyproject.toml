@@ -2,6 +2,8 @@
 name = "taxdome-tool"
 version = "0.1.0"
 description = "Scripted-browser access to a firm's TaxDome portal, as a CLI and a local MCP tool server."
+license = "MIT"
+license-files = ["LICENSE"]
 requires-python = ">=3.12"
 dependencies = [
     "playwright>=1.50",

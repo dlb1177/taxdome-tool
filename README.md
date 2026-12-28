@@ -353,3 +353,7 @@ and refusals, folder moves' visibility, organizer views (sensitive answers hidde
 copies) and review/archive calls, checklist edits sent as the editor sends them, and tax return
 delivery (the send body, its refusals, lock/unlock, delete). They run without a browser or a
 network.
+
+## License
+
+[MIT](LICENSE)
