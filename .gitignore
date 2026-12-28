@@ -1,0 +1,26 @@
+# Never commit anything the tool downloads, its browser profile, or logs.
+# Those live under ~/Library/Application Support/taxdome-tool, but guard anyway.
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+profile/
+scratch/
+downloads/
+logs/
+*.zip
+*.pdf
+*.log
+.env
+debug/
+
+# Private to the owner's Mac: working notes with real client codes and ids, drafted client
+# requests, and TaxDome's own route list. This repo is public, so these never go in it.
+NEXT.md
+ADDENDUM-writes.md
+TAXDOME_TOOL_BRIEF.md
+requests/
+fixtures/
+captures/
+.claude/
+.DS_Store
